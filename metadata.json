@@ -1,0 +1,6 @@
+{
+  "name": "ZORAVELLE",
+  "description": "ZORAVELLE — Beauty Begins With You. Luxury skincare and botanical beauty e-commerce platform in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
